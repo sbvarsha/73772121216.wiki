@@ -56,4 +56,5 @@ Q4: Grafana
 2.Configure Prometheus as a data source in Grafana. 
 ![grafana_prometheus](https://github.com/sbvarsha/73772121216/assets/150310119/06c338d6-63b5-400a-b40e-ac383f3cb76d)
 
-######3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus.
+3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus.
+![grafana_simple](https://github.com/sbvarsha/73772121216/assets/150310119/186c950a-5eaa-45de-b277-7a6669cf0877)
