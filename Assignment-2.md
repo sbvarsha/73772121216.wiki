@@ -60,9 +60,9 @@ c.Push the new image to the dockerhub
 ![grafana_simple](https://github.com/sbvarsha/73772121216/assets/150310119/186c950a-5eaa-45de-b277-7a6669cf0877)
 
 #Q5: Poster Designing and Presentation: 
+![Poster](https://github.com/sbvarsha/73772121216/assets/150310119/5c84b9b9-a122-4c88-aa3e-6d05098a3e88)
 
 #Q6: Case Studies of Successful DevOps Implementations: 
-Create a PPT by taking a real-world case studies of companies that have successfully implemented DevOps practices.
 
 #Q7: LinkedIn Post: 
 
