@@ -34,7 +34,7 @@ b.Tag the alpine image with your register_number
 c.Push the new image to the dockerhub
 ![docker_push](https://github.com/sbvarsha/73772121216/assets/150310119/70d7e989-029c-48d3-accd-f4482f9c1284)
 
-Q3: Prometheus 
+#Q3: Prometheus 
 
 1.Download and install Prometheus in the Ubuntu VM.
 ![prometheus_install](https://github.com/sbvarsha/73772121216/assets/150310119/339676c1-5b7e-4ab8-930f-61214944a08d)
@@ -48,7 +48,7 @@ Q3: Prometheus
 4.Check the "Targets" page to ensure that Prometheus is successfully scraping metrics.
 ![prometheus_targets](https://github.com/sbvarsha/73772121216/assets/150310119/68fc3c7e-fc75-435d-a998-3cc98afbd6ea)
 
-Q4: Grafana 
+#Q4: Grafana 
 
 1.Download and install Grafana in the Ubuntu VM.
 ![grafana_installation](https://github.com/sbvarsha/73772121216/assets/150310119/bc9c11cb-2df0-4eb6-8f26-ff5fc3c01111)
@@ -58,3 +58,8 @@ Q4: Grafana
 
 3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus.
 ![grafana_simple](https://github.com/sbvarsha/73772121216/assets/150310119/186c950a-5eaa-45de-b277-7a6669cf0877)
+
+#Q5: Poster Designing and Presentation: 
+
+#Q6: Case Studies of Successful DevOps Implementations: 
+Create a PPT by taking a real-world case studies of companies that have successfully implemented DevOps practices.
