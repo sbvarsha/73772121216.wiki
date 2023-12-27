@@ -14,3 +14,29 @@ c.Install the package called tree
 ![ansible_tree](https://github.com/sbvarsha/73772121216/assets/150310119/8199e067-8840-436d-8f7e-dbc35befd514)
 
 Commit the Ansible playbook to GitHub repo 
+![ansible_commit](https://github.com/sbvarsha/73772121216/assets/150310119/67e3f639-d0da-43f6-bd68-b79837db4aa8)
+
+#Q2: Containerization and Orchestration | Docker 
+
+1.Download and install Docker in the Ubuntu VM.
+![docker_install](https://github.com/sbvarsha/73772121216/assets/150310119/12970945-6dda-456f-8bd8-89a9207e50ab)
+
+2.Create an account in DockerHub with the personal email ID.
+![dockerhub_account](https://github.com/sbvarsha/73772121216/assets/150310119/9abce246-417a-496b-989d-b0b8782cdf72)
+
+3.Do the following things in the Docker: 
+a.Pull the image called alpine
+![docker_pull](https://github.com/sbvarsha/73772121216/assets/150310119/95755de5-24f8-4ef4-987f-fbd3fc2c476d)
+
+b.Tag the alpine image with your register_number
+![docker_tag](https://github.com/sbvarsha/73772121216/assets/150310119/aca1b692-389a-4f17-af8e-c866502931b1)
+
+c.Push the new image to the dockerhub
+![docker_push](https://github.com/sbvarsha/73772121216/assets/150310119/70d7e989-029c-48d3-accd-f4482f9c1284)
+
+Q3: Prometheus 
+
+1.Download and install Prometheus in the Ubuntu VM 1M
+2.Configure Prometheus to scrape basic metrics from the machine itself. 1M
+3.Confirm that Prometheus is up and running by accessing its web interface 1M
+4.Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 1M
