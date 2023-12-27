@@ -55,7 +55,7 @@ e.Area of Interest:
 3.Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command.
 ![jenkin_final](https://github.com/sbvarsha/73772121216/assets/150310119/3790fb52-e179-494f-90b4-a700be138d5d)
 
-Q4: Create react app 
+#Q4: Create react app 
 
 1.Create a basic react app.
 ![react_created](https://github.com/sbvarsha/73772121216/assets/150310119/7ebc5b12-084b-48df-a545-e15fe8e485a3)
@@ -73,3 +73,12 @@ e.Area of Interest:
 
 4.Deploy the same app in Github Pages.
 
+#Q5: Deploy the app in Github Pages via Jenkins 
+
+1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB.
+
+2.Automate the deployment of above created code in this job. The job should be successfully executed.
+ 
+Add the screenshot for each step in GitHub Wiki with the topics and commands.
+
+Q6: Video Creation Assignment: DevOps in 3 Minutes: 
