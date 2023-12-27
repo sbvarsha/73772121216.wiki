@@ -62,18 +62,9 @@ c.Push the new image to the dockerhub
 #Q5: Poster Designing and Presentation: 
 ![Poster](https://github.com/sbvarsha/73772121216/assets/150310119/5c84b9b9-a122-4c88-aa3e-6d05098a3e88)
 
-#Q6: Case Studies of Successful DevOps Implementations: 
-
-#Q7: LinkedIn Post: 
-
 #Q8: Dev.to Post: 
 
-1.Create an account in Dev.to website.
+1.Create an account in Dev.to website. 
+![dev](https://github.com/sbvarsha/73772121216/assets/150310119/963aef5f-b4c4-4bf1-9c1e-e04297382331)
 
-2.Create a public post in the same website for the given tool with the given template:
-a.Programming Language used to create that tool
-b.Parent Company of that tool
-c.Tool Overview: Purpose and Functionality
-d.Logo of that tool
-e.Whether it is open source or paid one
 
