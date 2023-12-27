@@ -71,8 +71,6 @@ e.Area of Interest:
 3.Test the app locally and take the screenshot.
 ![react_test_app](https://github.com/sbvarsha/73772121216/assets/150310119/ed49920b-accf-42e4-9594-2b00110888bf)
 
-4.Deploy the same app in Github Pages.
-
 #Q5: Deploy the app in Github Pages via Jenkins 
 
 1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB.
@@ -81,4 +79,3 @@ e.Area of Interest:
  
 Add the screenshot for each step in GitHub Wiki with the topics and commands.
 
-Q6: Video Creation Assignment: DevOps in 3 Minutes: 
