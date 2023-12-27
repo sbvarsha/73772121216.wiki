@@ -63,3 +63,17 @@ c.Push the new image to the dockerhub
 
 #Q6: Case Studies of Successful DevOps Implementations: 
 Create a PPT by taking a real-world case studies of companies that have successfully implemented DevOps practices.
+
+#Q7: LinkedIn Post: 
+
+#Q8: Dev.to Post: 
+
+1.Create an account in Dev.to website.
+
+2.Create a public post in the same website for the given tool with the given template:
+a.Programming Language used to create that tool
+b.Parent Company of that tool
+c.Tool Overview: Purpose and Functionality
+d.Logo of that tool
+e.Whether it is open source or paid one
+
