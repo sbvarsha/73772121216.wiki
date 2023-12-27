@@ -71,5 +71,5 @@ e.Area of Interest:
 3.Test the app locally and take the screenshot.
 ![react_test_app](https://github.com/sbvarsha/73772121216/assets/150310119/ed49920b-accf-42e4-9594-2b00110888bf)
 
-########4.Deploy the same app in Github Pages.
+4.Deploy the same app in Github Pages.
 
